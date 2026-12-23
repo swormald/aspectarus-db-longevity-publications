@@ -1,9 +1,9 @@
 {
   "profile": "data-package",
-  "name": "aspectaris-db-publications",
-  "title": "Aspectaris Publications",
+  "name": "aspectarus-db-publications",
+  "title": "Aspectarus Publications",
   "description": "A Git-versioned publication shard with citation metadata, source references, and five licensed PDF copies.",
-  "homepage": "https://github.com/swormald/aspectaris-db-publications",
+  "homepage": "https://github.com/swormald/aspectarus-db-publications",
   "version": "1.0.0",
   "publication_schema_version": 1,
   "resources": [

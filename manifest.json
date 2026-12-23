@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "id": "bfd1b908-e4ea-5126-a7ee-c2d2934b03d1",
   "repoType": "db-shard",
-  "name": "Aspectaris Publications",
+  "name": "Aspectarus Publications",
   "provides": [
-    "aspectaris.publications.v1"
+    "aspectarus.publications.v1"
   ],
   "entrypoints": {
     "snapshot": "data/publications.jsonl",
