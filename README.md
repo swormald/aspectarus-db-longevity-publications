@@ -67,3 +67,7 @@ Jeremy M. Van Raamsdonk, Siegfried Hekimi.
 [PDF](db/pdfs/van-raamsdonk-hekimi-2009-sod-2-c-elegans-lifespan.pdf) · [DOI](https://doi.org/10.1371/journal.pgen.1000361) · [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC2628729/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 Part of [Aspectarus](https://github.com/swormald/aspectarus).
+
+## License
+
+[CC BY-SA 4.0](LICENSE). A repo that copies this data must use the same license. Third-party material keeps its own license, as listed above.
