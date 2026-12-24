@@ -1,4 +1,5 @@
 {
+  "$schema": "https://swormald.github.io/aspectarus/schema/v1/manifest.schema.json",
   "schemaVersion": 1,
   "id": "bfd1b908-e4ea-5126-a7ee-c2d2934b03d1",
   "repoType": "db-shard",
@@ -9,5 +10,8 @@
   "entrypoints": {
     "snapshot": "data/publications.jsonl",
     "package": "datapackage.json"
+  },
+  "schemas": {
+    "aspectarus.publications.v1": "schemas/publication.schema.json"
   }
 }
